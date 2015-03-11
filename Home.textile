@@ -7,3 +7,5 @@ h3. ENJMIN - Guillaume Dor
 ** A / RightClick : Rotate platform
 
 * Demo : "Here":http://bibu.bibuland.fr/ChickenProject/
+
+* Trailer : "Here":http://bibu.bibuland.fr/trailer.mp4
