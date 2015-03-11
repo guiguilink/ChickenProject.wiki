@@ -1,10 +1,9 @@
 h1. Chicken Project
 
-h2. ENJMIN - Guillaume Dor
+h3. ENJMIN - Guillaume Dor
 
 * Controls :
 ** Space / LeftCLick : Launch chicken
 ** A / RightClick : Rotate platform
 
-* Demo : 
-Here
+* Demo : "Here":http://bibu.bibuland.fr/ChickenProject/
