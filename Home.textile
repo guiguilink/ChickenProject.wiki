@@ -1,6 +1,6 @@
-# Chicken Project
+h1. Chicken Project
 
-## ENJMIN - Guillaume Dor
+h2. ENJMIN - Guillaume Dor
 
 * Controls :
 ** Space / LeftCLick : Launch chicken
